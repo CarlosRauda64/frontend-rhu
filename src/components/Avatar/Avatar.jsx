@@ -1,0 +1,11 @@
+export default function Avatar({ src, alt, size = 40 }) {
+  return (
+    <img
+      src={src}
+      alt={alt}
+      width={size}
+      height={size}
+      style={{ borderRadius: '50%' }}
+    />
+  );
+}
