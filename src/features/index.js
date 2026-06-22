@@ -1,1 +1,12 @@
-export { default as HomePage } from './Home/pages/HomePage';
+export { default as LoginPage } from './Auth/pages/LoginPage';
+export { default as DashboardPage } from './Dashboard/pages/DashboardPage';
+export { default as UsuariosPage } from './Usuarios/pages/UsuariosPage';
+export { default as EmpleadosListPage } from './Empleados/pages/EmpleadosListPage';
+export { default as EmpleadoCreatePage } from './Empleados/pages/EmpleadoCreatePage';
+export { default as EmpleadoEditPage } from './Empleados/pages/EmpleadoEditPage';
+export { default as EmpleadoDetailPage } from './Empleados/pages/EmpleadoDetailPage';
+export { default as PlanillasPage } from './Planillas/pages/PlanillasPage';
+export { default as PlanillaDetailPage } from './Planillas/pages/PlanillaDetailPage';
+export { default as BoletaPage } from './Planillas/pages/BoletaPage';
+export { default as ParametrosPage } from './Parametros/pages/ParametrosPage';
+export { default as AusenciasPage } from './Ausencias/pages/AusenciasPage';
